@@ -1,0 +1,26 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Python environments and generated files
+.venv/
+.venv_repaired/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local databases and runtime data
+instance/
+*.db
+
+# JavaScript dependencies and build output
+node_modules/
+client/node_modules/
+client/dist/
+
+# Editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
